@@ -12,7 +12,7 @@ Version Number: `M7YUAV0`
 https://www.androidfilehost.com/?fid=11410963190603912141
 
 # Additional notes:
-This firmware is a self extracting exe and the extract files are randomly names here is a rough name of the files
+This firmware is a self extracting exe and the extract files are randomly names here is a rough names of the files
 * `B1M7Y0Y0CL00.mbn` is the boot.img
 * `C1M7Y0Y0CL00.mbn` is the firehose for the device (prog_emmc_firehose_8909_ddr.mbn)
 * `e1m7uay0cl10.mbn` is the splash.img
