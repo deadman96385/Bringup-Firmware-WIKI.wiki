@@ -1,1 +1,1 @@
-Devices go here
+[Galaxy J7 2017](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Galaxy-J7-2017)
