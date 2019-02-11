@@ -3,6 +3,7 @@
     * [Alcatel](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Alcatel)
     * [Google](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Google)
     * [Huawei](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Huawei)
+    * [Lenovo](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Lenovo)
     * [LG](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-LG)
     * [Motorola](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Motorola)
     * [Nokia](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Nokia)
