@@ -1,0 +1,1 @@
+List devices, with firmware, android version, etc
