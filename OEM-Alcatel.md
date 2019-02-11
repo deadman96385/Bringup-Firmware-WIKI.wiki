@@ -1,1 +1,1 @@
-Devices go here
+# [Alcatel Ideal](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Alcatel-Ideal)
