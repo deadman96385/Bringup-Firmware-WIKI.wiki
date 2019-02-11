@@ -1,1 +1,1 @@
-This page will list all the supported oems
+This page is primarily just a placeholder for the sidebar to look good.
