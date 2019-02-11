@@ -15,7 +15,6 @@ https://www.androidfilehost.com/?fid=1322778262904008391
 
 ***
 
-# Device Info
 Model Number: `SM-T677`
 
 Carrier: `International LTE`
@@ -32,7 +31,6 @@ https://www.androidfilehost.com/?fid=1395089523397890132
 
 ***
 
-# Device Info
 Model Number: `SM-T670`
 
 Carrier: `Wifi Only`
