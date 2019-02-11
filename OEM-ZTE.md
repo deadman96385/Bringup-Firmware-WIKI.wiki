@@ -5,4 +5,4 @@
 * [PrimeTime](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-PrimeTime)
 
 # Watches:
-[Quartz](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Quartz)
+* [Quartz](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Quartz)
