@@ -3,12 +3,15 @@ Model Number: `OT-4060A`
 
 Android Version: `5.1.1`
 
+Version Number: `M7YUAV0`
+<details>
+  <summary>Click to expand</summary>
+
 
 # Download Link:
 https://www.androidfilehost.com/?fid=11410963190603912141
 
 # Additional notes:
-
 This firmware is a self extracting exe and the extract files are randomly names here is a rough name of the files
 * `B1M7Y0Y0CL00.mbn` is the boot.img
 * `C1M7Y0Y0CL00.mbn` is the firehose for the device (prog_emmc_firehose_8909_ddr.mbn)
@@ -31,3 +34,4 @@ This firmware is a self extracting exe and the extract files are randomly names 
 * `X1M0UA00CL10.mbn` could be TCLPersist.img but not 100%
 * `y1m7uay0cl10.mbn.zip` is the system.img
 * `Z1M7Y0Y0CL00.mbn` is the patch0.xml
+</details>
