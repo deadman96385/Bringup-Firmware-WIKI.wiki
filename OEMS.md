@@ -1,12 +1,10 @@
-This page is primarily just a placeholder for the sidebar to look good.
-
-But here is the template for adding firmware
+## Here is the template for the firmware sections
 
 https://del.dog/xasicujiva.md
 
 Which will create something that looks like this
 
-# Device Info
+## Device Info
 Model Number: `SM-J727A`
 
 Carrier: `AT&T`
