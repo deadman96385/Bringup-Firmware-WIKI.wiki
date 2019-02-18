@@ -1,10 +1,10 @@
 # Device Info
-Model Number: `R775`
-
 # Tizen 3
 <details>
 
 Carrier: `AT&T`
+
+Model Number: `R775A`
 
 Version Number: `R775AUCU1BRH1`
 <details>
@@ -18,6 +18,8 @@ https://www.androidfilehost.com/?fid=11410963190603906605
 
 Carrier: `Korea`
 
+Model Number: `R775S`
+
 Version Number: `R775SKU2CRG4`
 <details>
   <summary>Click to expand</summary>
@@ -29,6 +31,8 @@ https://www.androidfilehost.com/?fid=11410963190603906602
 ***
 
 Carrier: `Verizon`
+
+Model Number: `R775V`
 
 Version Number: `R775VVRU1BRC6`
 <details>
@@ -42,7 +46,21 @@ https://www.androidfilehost.com/?fid=11410963190603906602
 # Tizen 4
 <details>
 
+Carrier: `Bluetooth Only`
+
+Version Number: `R770XXU2DSA1`
+<details>
+  <summary>Click to expand</summary>
+
+# Download Link:
+https://www.androidfilehost.com/?fid=11410963190603906605
+</details>
+
+***
+
 Carrier: `AT&T`
+
+Model Number: `R775A`
 
 Version Number: `R775AUCU1CSA1`
 <details>
@@ -56,6 +74,8 @@ https://www.androidfilehost.com/?fid=1395089523397894467
 
 Carrier: `Korea`
 
+Model Number: `R775S`
+
 Version Number: `R775SKSU2DSA1`
 <details>
   <summary>Click to expand</summary>
@@ -68,6 +88,8 @@ https://www.androidfilehost.com/?fid=11410963190603914818
 
 Carrier: `T-Mobile`
 
+Model Number: `R775T`
+
 Version Number: `R775TUVU1DRL6`
 <details>
   <summary>Click to expand</summary>
@@ -79,6 +101,8 @@ https://www.androidfilehost.com/?fid=11410963190603905834
 ***
 
 Carrier: `Verizon`
+
+Model Number: `R775V`
 
 Version Number: `R775VVRU1CRL8`
 <details>
