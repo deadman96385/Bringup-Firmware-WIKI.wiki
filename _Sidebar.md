@@ -5,5 +5,6 @@
     * [HTC](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-HTC)
     * [Huawei](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Huawei)
     * [Lenovo](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Lenovo)
+    * [Motorola](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Motorola)
     * [Samsung](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Samsung)
     * [ZTE](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-ZTE)
