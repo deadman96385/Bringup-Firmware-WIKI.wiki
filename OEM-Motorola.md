@@ -1,1 +1,7 @@
-Firmware will go here once some adds it contact @deadman96385 for permission to edit the wiki if you would like to help
+# Phones:
+* [Moto X4](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Moto-X4)
+
+# Tablets:
+
+# Watches:
+
