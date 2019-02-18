@@ -1,1 +1,1 @@
-devices
+Firmware will go here once some adds it contact @deadman96385 for permission to edit the wiki if you would like to help
