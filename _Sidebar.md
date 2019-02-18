@@ -1,6 +1,7 @@
  * [Home](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Home)
   * [OEM List](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEMS)
     * [Alcatel](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Alcatel)
+    * [Google](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Google)
     * [HTC](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-HTC)
     * [Huawei](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Huawei)
     * [Lenovo](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Lenovo)
