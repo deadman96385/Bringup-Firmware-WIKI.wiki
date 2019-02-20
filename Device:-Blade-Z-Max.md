@@ -14,6 +14,9 @@ https://www.androidfilehost.com/?fid=11410963190603910728
 
 # QFIL Download Link
 https://www.androidfilehost.com/?fid=1395089523397897005
+
+# Support files to flash with QFIL
+https://www.androidfilehost.com/?fid=1395089523397897004
 </details>
 
 ***
