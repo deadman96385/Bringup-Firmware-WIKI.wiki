@@ -1,6 +1,7 @@
 # Phones:
 * [Blade Z Max](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device:-Blade-Z-Max)
 * [Maven 3](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Maven-3)
+* [Blade Spark](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Blade-Spark)
 
 # Tablets:
 * [PrimeTime](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-PrimeTime)
