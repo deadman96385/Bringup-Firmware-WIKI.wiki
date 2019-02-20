@@ -9,8 +9,11 @@ Version Number: `B25`
 <details>
   <summary>Click to expand</summary>
 
-# Download Link:
+# Sdcard Download Link:
 https://www.androidfilehost.com/?fid=11410963190603910728
+
+# QFIL Download Link
+https://www.androidfilehost.com/?fid=1395089523397897005
 </details>
 
 ***
