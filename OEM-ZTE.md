@@ -3,6 +3,7 @@
 * [Maven 3](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Maven-3)
 * [Blade Spark](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Blade-Spark)
 * [Tempo X](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Tempo-X)
+* [Avid Trio](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Avid-Trio)
 
 # Tablets:
 * [PrimeTime](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-PrimeTime)
