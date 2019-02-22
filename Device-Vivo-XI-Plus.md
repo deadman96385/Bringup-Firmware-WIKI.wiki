@@ -1,5 +1,5 @@
 # Device Info
-Model Number: `V0320WW`
+Model Number: `V0310WW`
 
 Carrier: `International`
 
