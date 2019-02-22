@@ -8,3 +8,6 @@
 * [Yoga Tab 3](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/Device-Yoga-Tab-3)
 
 # Watches:
+
+
+If your device isn't listed also checkout here for other devices https://mirrors.lolinet.com/firmware/lenovo/
