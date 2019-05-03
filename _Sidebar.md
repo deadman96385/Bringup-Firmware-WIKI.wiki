@@ -9,3 +9,4 @@
     * [Motorola](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Motorola)
     * [Samsung](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Samsung)
     * [ZTE](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-ZTE)
+    * [Xiaomi](https://github.com/deadman96385/Bringup-Firmware-WIKI/wiki/OEM-Xiaomi)
